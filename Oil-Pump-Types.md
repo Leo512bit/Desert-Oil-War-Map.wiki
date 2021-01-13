@@ -1,0 +1,1 @@
+Desert Oil War currently has 3 different types of oil pumps each with different stats 
